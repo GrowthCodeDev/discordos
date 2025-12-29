@@ -180,4 +180,5 @@ using a database such as SQLite or PostgreSQL.
 LICENSE
 --------------------------------------------------
 
-MIT (or your preferred license)
+MIT
+
